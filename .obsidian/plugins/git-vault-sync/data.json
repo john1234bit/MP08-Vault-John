@@ -1,0 +1,20 @@
+{
+  "remoteUrl": "https://github.com/Vinzent03/obsidian-git.git",
+  "branch": "main",
+  "authorName": "",
+  "authorEmail": "",
+  "username": "",
+  "token": "",
+  "commitMessage": "vault sync {{date}}",
+  "autoSyncEnabled": true,
+  "autoSyncInterval": 15,
+  "syncOnStartup": false,
+  "lastSyncAt": 0,
+  "excludePaths": ".obsidian/workspace.json\n.obsidian/workspace-mobile.json\n.DS_Store\n.trash/",
+  "language": "auto",
+  "syncEngine": "auto",
+  "apiBaseline": {
+    "commitSha": null,
+    "shas": {}
+  }
+}

@@ -2,7 +2,7 @@
   "remoteURL": "https://github.com/john1234bit/MP08-Vault-John.git",
   "gitLocation": "",
   "syncinterval": 5,
-  "isSyncOnLoad": false,
+  "isSyncOnLoad": true,
   "checkStatusOnLoad": true,
   "noticeLevel": "ALL",
   "showSyncSuccessNotice": true

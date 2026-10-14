@@ -1,6 +1,13 @@
 ---
-tags: [MP08, RA1, A3, XAMPP, Apache, MySQL]
-created: [DATA D'AVUI]
+tags:
+  - MP08
+  - RA1
+  - A3
+  - XAMPP
+  - Apache
+  - MySQL
+created:
+  - 10\14\2026
 status: completat
 ---
 
@@ -55,7 +62,7 @@ Fes clic al botó Crear (Create).
 ![[Pasted image 20261013050625.png]]
 
 ### 4. localhost funcionant
-![[xampp-04-localhost.png]]
+![[Pasted image 20261014025003.png]]
 
 ### 5. phpMyAdmin i base de dades creada
 ![[Pasted image 20261013050741.png]]
@@ -66,7 +73,7 @@ Fes clic al botó Crear (Create).
 - **SO**: ![[Pasted image 20261013050901.png]]
 
 > [!WARNING] Error trobat
-> **Símptoma:** [descriu l'error, o escriu "cap error"]
+> **Símptoma:** [cap error]
 > **Causa:** [per què passa, si n'hi ha]
 > **Solució aplicada:** [què has fet exactament]
 

@@ -1,6 +1,13 @@
 ---
-tags: [MP08, RA1, A4, WordPress, wp-config, XAMPP]
-created: [DATA D'AVUI]
+tags:
+  - MP08
+  - RA1
+  - A4
+  - WordPress
+  - wp-config
+  - XAMPP
+created:
+  - 10\19\2026
 status: completat
 ---
 

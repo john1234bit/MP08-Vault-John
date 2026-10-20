@@ -158,8 +158,19 @@ define( 'WP_DEBUG_DISPLAY', false ); // no mostris errors al frontend
 
 ## Estructura de directoris segons la IA
 
-[enganxa aquí, tal qual, el que t'ha dit la IA sobre com queden
-organitzats els fitxers de WordPress dins de htdocs]
+C:\
+└── xampp\
+    └── htdocs\
+        └── wordpress\
+            ├── wp-admin\
+            ├── wp-content\
+            ├── wp-includes\
+            ├── index.php
+            ├── wp-config.php
+            ├── wp-config-sample.php
+            ├── wp-load.php
+            ├── wp-login.php
+            └── altres fitxers PHP
 
 ## Estructura real (observada al teu ordinador)
 

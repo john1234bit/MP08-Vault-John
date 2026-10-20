@@ -119,8 +119,41 @@ Ahora haz el paso 5 y dime una cosa: ¿en tu carpeta C:\xampp\htdocs\wordpress e
 ## wp-config.php (versió anonimitzada)
 
 ```php
-[enganxa aquí el teu wp-config.php -- si DB_PASSWORD o les claus
-AUTH/SALT no són buides, substitueix els valors reals per XXXX]
+define( 'DB_NAME', 'wordpress_db' );
+
+define( 'DB_USER', 'root' );
+
+define( 'DB_PASSWORD', '' );        // buida per defecte a XAMPP local
+
+define( 'DB_HOST', 'localhost' );
+
+define( 'DB_CHARSET', 'utf8mb4' );  // ha de coincidir amb la BD
+
+define( 'DB_COLLATE', 'utf8mb4_unicode_ci' );
+
+define('AUTH_KEY',         'XXXXXXXXXXXXXX');
+
+define('SECURE_AUTH_KEY',  '|XXXXXXXXXXXXXX');
+
+define('LOGGED_IN_KEY',    'XXXXXXXXXXXXXX);
+
+define('NONCE_KEY',        'XXXXXXXXXXXXXX
+
+define('AUTH_SALT',        'XXXXXXXXXXXXXX`');
+
+define('XXXXXXXXXXXXXX');
+
+define('XXXXXXXXXXXXXX');
+
+define('XXXXXXXXXXXXXX);
+
+  
+
+define( 'WP_DEBUG', true );          // activat en desenvolupament
+
+define( 'WP_DEBUG_LOG', true );      // guarda errors a wp-content/debug.log
+
+define( 'WP_DEBUG_DISPLAY', false ); // no mostris errors al frontend
 ```
 
 ## Estructura de directoris segons la IA
@@ -134,9 +167,9 @@ organitzats els fitxers de WordPress dins de htdocs]
 realment -- carpetes i fitxers principals]
 
 > [!WARNING] Error trobat durant la instal·lació
-> **Símptoma:** [descriu l'error, o escriu "cap error"]
-> **Causa:** [per què passa, si n'hi ha]
-> **Solució aplicada:** [què has fet exactament]
+> **Símptoma:** Cap error
+> **Causa:** Cap error
+> **Solució aplicada:** Cap error
 
 > [!TIP] Comparativa: IA vs. realitat
 > [La guia de la IA tenia algun pas equivocat, desactualitzat o

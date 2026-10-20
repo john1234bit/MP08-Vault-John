@@ -174,8 +174,26 @@ C:\
 
 ## Estructura real (observada al teu ordinador)
 
-[obre C:\xampp\htdocs\wordpress i escriu aquí què hi trobes
-realment -- carpetes i fitxers principals]
+```text
+C:\
+└── xampp\
+    └── htdocs\
+        └── wordpress\
+            ├── wp-admin\
+            ├── wp-content\
+            ├── wp-includes\
+            ├── index.php
+            ├── license.txt
+            ├── readme.html
+            ├── wp-activate.php
+            ├── wp-blog-header.php
+            ├── wp-comments-post.php
+            ├── wp-config-sample.php
+            ├── wp-config.php
+            └── altres fitxers de WordPress
+```
+
+
 
 > [!WARNING] Error trobat durant la instal·lació
 > **Símptoma:** Cap error
@@ -184,6 +202,4 @@ realment -- carpetes i fitxers principals]
 
 > [!TIP] Comparativa: IA vs. realitat
 > [La guia de la IA tenia algun pas equivocat, desactualitzat o
-> inventat? Coincidia l'estructura de directoris que et va donar amb
-> la que has trobat realment? Explica-ho amb exemples concrets.]
-
+> la ia ha fet tot be i perfecte

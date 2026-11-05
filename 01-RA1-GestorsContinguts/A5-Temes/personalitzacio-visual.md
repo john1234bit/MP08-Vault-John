@@ -44,7 +44,11 @@ status: completat
 ![[child-theme-actiu.png]]
 
 > [!QUOTE] Prompt utilitzat (si has tingut algun problema)
-> []
+> [ROL: Actúa como un desarrollador experto en WordPress, especializado en temas hijo (child themes) y en el tema Astra.
+> CONTEXTO: Estoy haciendo una práctica de clase en un WordPress local con XAMPP en Windows 11. Tengo el tema Astra activo. He creado la carpeta C:\xampp\htdocs\wordpress\wp-content\themes\astra-child\ con dos archivos: style.css (con la cabecera Theme Name, Description, Author, Template: astra y Version, más tres reglas CSS) y functions.php (con wp_enqueue_style para cargar primero el estilo del padre y luego el del hijo). Los archivos se guardaron bien, con extensión .css y .php. Sin embargo, en Aparença → Temes el tema hijo no aparece en la lista, aunque he recargado con Ctrl+F5.
+> TAREA: Diagnostica por qué WordPress no detecta el tema hijo y dime cómo solucionarlo, ordenando las causas posibles de más a menos probable.
+> FORMATO: Una explicación breve de la causa (2-3 frases) y una lista numerada de pasos para arreglarlo, mostrando solo el fragmento de código corregido si hace falta. ]
+> 
 
 > [!TIP] Com t'ha ajudat la IA
 > M'ajudat en alguns errors com que no hem funciones  notes 

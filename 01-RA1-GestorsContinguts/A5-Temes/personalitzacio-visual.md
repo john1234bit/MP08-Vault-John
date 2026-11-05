@@ -47,9 +47,7 @@ status: completat
 > [enganxa aquí el prompt que vas construir a la secció 4]
 
 > [!TIP] Com t'ha ajudat la IA
-> [explica quin problema tenies, què et va respondre la IA, i si la
-> solució va funcionar tal qual o vas haver d'ajustar-la. Si no has
-> tingut cap problema, escriu-ho igualment: "No he necessitat la IA,
-> tot ha funcionat seguint els passos oficials."]
+M'ha ajudat en alguns errors com que no em funciones les notes 
+> 
 
 

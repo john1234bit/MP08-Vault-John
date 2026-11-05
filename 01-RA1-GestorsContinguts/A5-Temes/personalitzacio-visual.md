@@ -44,10 +44,10 @@ status: completat
 ![[child-theme-actiu.png]]
 
 > [!QUOTE] Prompt utilitzat (si has tingut algun problema)
-> [enganxa aquí el prompt que vas construir a la secció 4]
+> []
 
 > [!TIP] Com t'ha ajudat la IA
-M'ha ajudat en alguns errors com que no em funciones les notes 
+> M'ajudat en alguns errors com que no hem funciones  notes 
 > 
 
 

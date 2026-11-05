@@ -30,7 +30,7 @@ status: completat
 
 ## Tema instal·lat
 - **Nom del tema**: ASTRA
-- **Colors i logotip**:
+- **Colors i logotip**: Text "JMR" amb estil neó en degradat blau i morat, a la capçalera. Blaus i morats (#2E75B6, #1F4E79 i #6A3FD0), que combinen amb la identitat tecnològica de JMR.
 
 ![[tema-customizer.png]]
 

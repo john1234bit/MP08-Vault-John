@@ -32,16 +32,14 @@ status: completat
 - **Nom del tema**: ASTRA
 - **Colors i logotip**: Text "JMR" amb estil neó en degradat blau i morat, a la capçalera. Blaus i morats (#2E75B6, #1F4E79 i #6A3FD0), que combinen amb la identitat tecnològica de JMR.
 
-![[Screenshot 2026-11-05 004757.png]]
+![[Screenshot 2026-11-05 004726.png]]
 
 ## Widgets configurats
 
-![[widgets-area.png]]
-![[widgets-lloc-real.png]]
-
+![[Screenshot 2026-11-05 004831.png]]
 ## Child Theme
 
-![[child-theme-actiu.png]]
+![[Screenshot 2026-11-05 004757 1.png]]
 
 > [!QUOTE] Prompt utilitzat (si has tingut algun problema)
 > [ROL: Actúa como un desarrollador experto en WordPress, especializado en temas hijo (child themes) y en el tema Astra.

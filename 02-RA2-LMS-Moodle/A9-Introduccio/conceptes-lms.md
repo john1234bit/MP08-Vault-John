@@ -22,7 +22,7 @@ status: completat
 >   taula, o sense diagrama.
 
 > [!NOTE] Definicions clau
-> - **LMS**: [la teva definició]
+> - **LMS**: Una plataforma digital dissenyada per crear,organitzar administrar i distribuir continguts educatius o de formacio
 > - **SCORM**: [la teva definició]
 > - **xAPI (Tin Can)**: [la teva definició]
 > - **Rols bàsics (estudiant/professor/administrador)**: [la teva definició]

@@ -67,8 +67,8 @@ status: completat
 
 ## Exemples reals a Catalunya
 - [Institut Antoni Pous i Argila] -- [https://campus.insantonipous.cat/]
-- [Institució 2] -- [enllaç]
-- [Institució 3] -- [enllaç]
+- [Escola de Mitjans Audiovisuals] -- [https://cfapalaudemar.cat/]
+- [Institució 3] -- [https://www.emav.com/]
 
 ## Jerarquia d'un LMS (Moodle)
 

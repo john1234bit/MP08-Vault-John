@@ -49,24 +49,24 @@ status: completat
 
 > [!WARNING] Dades corregides després de verificar-les
 > - **Dada 1**: [La IA deia que Moodle és gratuït] -> [La font oficial confirma que Moodle és de codi obert i compleix l'estàndard SCORM 1.2. El programa és gratuït, però l'allotjament pot tenir costos.] -- Font: [https://docs.moodle.org/all/es/Est%C3%A1ndares]
-> - **Dada 2**: [La IA deia que Google Classroom és gratuït] -> [La font oficial confirma que Google Workspace for Education Fundamentals no té cost per als centres educatius que compleixen els requisits.] -- Font: [URL]
+> - **Dada 2**: [La IA deia que Google Classroom és gratuït] -> [La font oficial confirma que Google Workspace for Education Fundamentals no té cost per als centres educatius que compleixen els requisits.] -- Font: [https://edu.google.com/workspace-for-education/editions/education-fundamentals/]
 
 ## Taula final (verificada i corregida)
 
-| Característica      | Moodle                                     | Canvas                                                    | Google Classroom                                     |
-| ------------------- | ------------------------------------------ | --------------------------------------------------------- | ---------------------------------------------------- |
-| Tipus de plataforma | Plataforma educativa de codi obert         | Plataforma educativa de codi obert amb serveis comercials | Plataforma educativa de Google                       |
-| Llicència           | GPL, programari lliure                     | AGPLv3, codi obert                                        | Programari propietari                                |
-| Preu                | Gratuït, però l'allotjament pot tenir cost | Pot ser de pagament segons el servei                      | Gratuït per als centres que compleixen els requisits |
-| On funciona         | Servidor propi o núvol                     | Principalment al núvol                                    | Al núvol                                             |
-| SCORM               | Sí, és compatible                          | Sí, mitjançant eines compatibles                          | No té suport natiu general                           |
-| xAPI                | Mitjançant complements i eines             | Mitjançant eines externes                                 | No té suport natiu general                           |
-| Facilitat d'ús      | Mitjana                                    | Alta                                                      | Molt alta                                            |
-| Personalització     | Moltes opcions                             | Diverses opcions                                          | Poques opcions                                       |
-| Millor ús           | Instituts, universitats i cursos en línia  | Universitats i grans centres educatius                    | Classes i activitats escolars                        |
+| Característica | Moodle | Canvas | Google Classroom |
+|---|---|---|---|
+| Tipus de plataforma | Plataforma educativa de codi obert | Plataforma educativa de codi obert i comercial | Plataforma educativa de Google |
+| Llicència | GPL | AGPLv3 en la versió oberta | Programari propietari |
+| Preu | Gratuït, però l'allotjament pot tenir cost | Depèn del servei contractat | Gratuït per als centres que compleixen els requisits |
+| On funciona | Servidor propi o núvol | Principalment al núvol | Al núvol |
+| SCORM | Compatible amb SCORM 1.2 | Compatible amb SCORM 1.2 i 2004 mitjançant una eina habilitada | Sense suport natiu general |
+| xAPI | Suport limitat mitjançant complements | Mitjançant eines externes | Sense suport natiu general |
+| Facilitat d'ús | Mitjana | Alta | Molt alta |
+| Personalització | Moltes opcions | Diverses opcions | Poques opcions |
+| Millor ús | Instituts, universitats i cursos en línia | Universitats i grans centres educatius | Classes i activitats escolars |
 
 ## Exemples reals a Catalunya
-- [Institució 1] -- [enllaç]
+- [Institut Antoni Pous i Argila] -- [https://campus.insantonipous.cat/]
 - [Institució 2] -- [enllaç]
 - [Institució 3] -- [enllaç]
 

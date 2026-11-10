@@ -24,8 +24,8 @@ status: completat
 > [!NOTE] Definicions clau
 > - **LMS**: Una plataforma digital dissenyada per crear,organitzar administrar i distribuir continguts educatius o de formacio
 > - **SCORM**: Es un conjunt de normes tecniques i estandars que permet crear, empaquetar i reutilitzar continguts daprenentatge en linia.
-> - **xAPI (Tin Can)**: [la teva definició]
-> - **Rols bàsics (estudiant/professor/administrador)**: [la teva definició]
+> - **xAPI (Tin Can)**: Especificacio tècnica d'e-learning aprovada per l'IEEE que permet registrar, emmagatzemar i analitzar experiències d'aprenentatge tant en línia com fora de línia.
+> - **Rols bàsics (estudiant/professor/administrador)**: Els rols basics defineixen els permisos i funcions de cada usuari.
 
 > [!QUOTE] El prompt que he construït
 > [enganxa aquí el prompt que vas escriure a la secció 4]

@@ -74,10 +74,10 @@ status: completat
 
 ```
 Lloc Moodle (Site)
-└── Categories -- [explica què és amb un exemple]
-    └── Cursos -- [explica què és amb un exemple]
-        └── Seccions / Temes -- [explica què és amb un exemple]
-            └── Activitats i Recursos -- [explica què és amb un exemple]
+└── Categories -- Són grups on s'organitzen les assignatures. Exemple: Informàtica]
+    └── Cursos -- [Són les classes que hi ha dins de cada grup. Exemple: Xarxes]
+        └── Seccions / Temes -- Són les parts en què es divideix una classe. Exemple: Tema 1 - Internet]
+            └── Activitats i Recursos -- [Són els exercicis i materials per aprendre. Exemple: un examen]
 ```
 
 ## Enllaços

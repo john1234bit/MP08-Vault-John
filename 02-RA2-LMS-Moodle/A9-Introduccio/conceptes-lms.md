@@ -28,7 +28,10 @@ status: completat
 > - **Rols bàsics (estudiant/professor/administrador)**: Els rols basics defineixen els permisos i funcions de cada usuari.
 
 > [!QUOTE] El prompt que he construït
-> [enganxa aquí el prompt que vas escriure a la secció 4]
+> [**ROL:** Actúa como un experto en plataformas educativas y herramientas para estudiar por Internet.**CONTEXTO:** Soy estudiante de un ciclo formativo de SMX (Sistemas Microinformáticos y Redes). Estoy aprendiendo qué son las plataformas LMS y quiero conocer las diferencias entre Moodle, Canvas y Google Classroom.
+> **TAREA:** Haz una comparación de estas tres plataformas. Explica qué tipo de programa es cada una, si son gratuitas o de pago, cómo se utilizan, dónde se guardan los cursos, si permiten añadir materiales y actividades, si funcionan con SCORM y xAPI, si son fáciles de utilizar y si permiten cambiar su diseño o añadir funciones nuevas. También explica para qué tipo de centro educativo o situación es mejor cada plataforma.
+>**FORMATO:** Presenta toda la información en una tabla comparativa con Moodle, Canvas y Google Classroom como columnas. Utiliza diferentes filas para cada característica. Escribe en catalán, con palabras sencillas, frases cortas y explicaciones fáciles de entender. Al final, añade una pequeña conclusión explicando cuál de las tres plataformas elegirías y por qué.
+
 
 ## Taula generada per la IA (sense editar)
 

@@ -23,7 +23,7 @@ status: completat
 
 > [!NOTE] Definicions clau
 > - **LMS**: Una plataforma digital dissenyada per crear,organitzar administrar i distribuir continguts educatius o de formacio
-> - **SCORM**: [la teva definició]
+> - **SCORM**: Es un conjunt de normes tecniques i estandars que permet crear, empaquetar i reutilitzar continguts daprenentatge en linia.
 > - **xAPI (Tin Can)**: [la teva definició]
 > - **Rols bàsics (estudiant/professor/administrador)**: [la teva definició]
 

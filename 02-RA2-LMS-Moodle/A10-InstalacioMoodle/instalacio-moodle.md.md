@@ -45,7 +45,6 @@ extension_dir="C:\xampp\php\ext"
 extension=curl
 extension=sodium
 
-
 Si les línies tenen un punt i coma (;) al principi, elimina'l perquè les extensions quedin activades.
 3. Modificar el valor de max_input_vars
 Busca la directiva max_input_vars dins del fitxer php.ini.
@@ -72,8 +71,6 @@ Quan hagis acabat de modificar el fitxer:
 9. Prem Stop a Apache.
 10. Espera que Apache s'aturi completament.
 11. Prem Start per tornar-lo a iniciar.
-
-
 12. Tornar a comprovar els requisits de Moodle
 Finalment, torna al navegador on tens oberta la instal·lació de Moodle i actualitza la pàgina de verificació dels requisits.
 
@@ -89,13 +86,69 @@ Nota: Si encara apareixen errors, comprova que estàs modificant el php.ini que 
 ## config.php (versió anonimitzada)
 
 ```php
-[enganxa aquí el teu config.php un cop generat per l'assistent --
-substitueix qualsevol valor sensible per XXXX si no és buit]
+[<?php  // Moodle configuration file
+
+  
+
+unset($CFG);
+
+global $CFG;
+
+$CFG = new stdClass();
+
+  
+
+$CFG->dbtype    = 'mariadb';
+
+$CFG->dblibrary = 'native';
+
+$CFG->dbhost    = 'localhost';
+
+$CFG->dbname    = 'moodle_db';
+
+$CFG->dbuser    = 'xxxx';
+
+$CFG->dbpass    = '';
+
+$CFG->prefix    = 'mdl_';
+
+$CFG->dboptions = array (
+
+  'dbpersist' => 0,
+
+  'dbport' => '',
+
+  'dbsocket' => '',
+
+  'dbcollation' => 'utf8mb4_unicode_ci',
+
+);
+
+  
+
+$CFG->wwwroot   = 'http://localhost/moodle';
+
+$CFG->dataroot  = 'C:\\moodledata';
+
+$CFG->admin     = 'admin';
+
+  
+
+$CFG->directorypermissions = 0777;
+
+  
+
+require_once(__DIR__ . '/lib/setup.php');
+
+  
+
+// There is no php closing tag in this file,
+
+// it is intentional because it prevents trailing whitespace problems!]
 ```
 
 ![[moodle-admin-sense-avisos.png]]
 
 > [!WARNING] Error trobat durant la instal·lació
-> **Símptoma:** [descriu l'error, o escriu "cap error"]
-> **Causa:** [per què passa, si n'hi ha]
-> **Solució aplicada:** [què has fet exactament]
+> **Símptoma:** [Cap error]
+

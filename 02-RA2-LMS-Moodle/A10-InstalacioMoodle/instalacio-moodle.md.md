@@ -104,11 +104,11 @@ $CFG->dblibrary = 'native';
 
 $CFG->dbhost    = 'localhost';
 
-$CFG->dbname    = 'moodle_db';
+$CFG->dbname    = 'xxxx';
 
 $CFG->dbuser    = 'xxxx';
 
-$CFG->dbpass    = '';
+$CFG->dbpass    = 'xxxx';
 
 $CFG->prefix    = 'mdl_';
 
@@ -147,7 +147,7 @@ require_once(__DIR__ . '/lib/setup.php');
 // it is intentional because it prevents trailing whitespace problems!]
 ```
 
-![[moodle-admin-sense-avisos.png]]
+
 
 > [!WARNING] Error trobat durant la instal·lació
 > **Símptoma:** [Cap error]

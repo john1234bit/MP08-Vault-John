@@ -23,14 +23,13 @@ status: completat
 - **Nom**: MP08 - Prova de Continguts
 - **Format**: Temes, 3 seccions
 
-## Tasca
-![[tasca-configuracio.png]]
+## Tasca![[vmware_rSO3BJEwZg.png]]
 
 ## Fòrum
-![[forum-primera-discussio.png]]
+
 
 ## Arxiu
-![[arxiu-visible.png]]
+![[vmware_d6AZBYbVT0.png]]
 
 ## Bloc personalitzat HTML
 

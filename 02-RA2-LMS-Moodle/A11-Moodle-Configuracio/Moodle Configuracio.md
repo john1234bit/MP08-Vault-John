@@ -42,3 +42,5 @@ Generar el codi d'un bloc lateral amb informació pràctica del curs (com ara un
 Un únic bloc de codi HTML complet amb els estils CSS integrats dins del mateix bloc (preferiblement amb CSS inline i/o una etiqueta <style> interna), fàcil de copiar i enganxar directament a l'editor de codi font del bloc de Moodle.]
 
 
+REFLEXIO
+M'ha agradat molt fer aquesta pràctica perquè ha estat molt entretinguda i pràctica. He après a crear i organitzar un curs a Moodle des de zero, afegir fòrums i personalitzar el disseny amb una mica de codi HTML. A més, fer servir la IA per ajudar-me amb el codi m'ha facilitat molt la feina.

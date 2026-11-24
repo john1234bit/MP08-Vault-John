@@ -26,8 +26,7 @@ status: completat
 ## Tasca![[vmware_rSO3BJEwZg.png]]
 
 ## Fòrum
-
-
+![[vmware_OYTFKaWKK0.png]]
 ## Arxiu
 ![[vmware_d6AZBYbVT0.png]]
 
@@ -42,4 +41,4 @@ TASCA — El que necessito que facis és...
 Generar el codi d'un bloc lateral amb informació pràctica del curs (com ara un breu avís, l'horari o disponibilitat de tutories i enllaços ràpids d'interès), aplicant estils visuals cuidats perquè encaixi bé en un espai estret.FORMAT — Presenta la resposta com a...
 Un únic bloc de codi HTML complet amb els estils CSS integrats dins del mateix bloc (preferiblement amb CSS inline i/o una etiqueta <style> interna), fàcil de copiar i enganxar directament a l'editor de codi font del bloc de Moodle.]
 
-Reflexio
+

@@ -22,7 +22,7 @@ status: completat
 >   grup creat.
 
 ## Usuaris de lloc/curs creats
-- **professor**: rol Professor al curs [nom curt del curs]
+- **professor**: rol Professor al curs MP08
 - **gestor-smx**: rol Gestor a nivell de lloc
 
 > [!QUOTE] El prompt que he construït

@@ -48,9 +48,12 @@ mireia.tomas,Smx@2024!,Mireia,Tomas Grau,mireia.tomas@fp-smx.local,MP08,student
 
 ## Verificació de permisos (compte estudiant)
 
-[copia aquí la taula de la secció 7, ja omplerta amb els resultats
-reals de la teva prova en incògnit]
+| Rol / Usuari | Àmbit d'aplicació | Gestió d'usuaris i cursos | Edició de continguts (`MP08`) | Accés a `Site administration` |
+| :--- | :--- | :--- | :--- | :--- |
+| **System Manager** (`gestor-smx`) | Tot el sistema (Global) | Sí (crear, editar i matricular usuaris/cursos) | Sí | Sí (gestió de plataforma, sense configuració tècnica del servidor) |
+| **Teacher** (`professor`) | Curs `MP08` | Només gestionar participants/grups dins de `MP08` | Sí (`Edit mode` disponible) | No |
+| **Student** (`clara.soler`, etc.) | Curs `MP08` | No | No (només lectura i lliurament d'activitats) | No |
 
 > [!TIP] Reflexió
-> [Hi ha hagut cap sorpresa en la verificació? El CSV que et va donar
-> la IA funcionava tal qual, o vas haver de corregir algun camp?]
+> [!tip] Reflexió
+> No hi ha hagut cap sorpresa en la verificació: cada rol té exactament els permisos previstos. El CSV generat per la IA ha funcionat tal qual a la primera, sense haver de corregir cap camp, cosa que demostra que l'estructura amb `course1` i `role1` estalvia molta feina manual.

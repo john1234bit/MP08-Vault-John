@@ -26,12 +26,21 @@ status: completat
 - **gestor-smx**: rol Gestor a nivell de lloc
 
 > [!QUOTE] El prompt que he construït
-> [enganxa aquí el prompt que vas escriure a la secció 4]
+> **ROL:** Actúa como un administrador experto de Moodle especializado en centros de Formación Profesional (SMX/DAW).  
+**CONTEXTO:** Quiero importar en bloque 5 estudiantes ficticios a mi curso de Moodle (nombre corto `MP08`) mediante un archivo CSV para simular un entorno real de FP.  
+**TAREA:** Genera el contenido completo del CSV con los 5 estudiantes ficticios (con contraseñas que cumplan la política de seguridad de Moodle) y explica brevemente cuáles son los campos obligatorios y qué valores deben llevar `course1` y `role1`.  
+**FORMATO:** Devuelve únicamente el bloque CSV limpio, separado por comas, listo para guardar en codificación UTF-8, seguido de la breve explicación de los campos.
+
 
 ## CSV generat (sense les contrasenyes reals si les has canviat)
 
 ```csv
-[enganxa aquí el contingut del CSV que has fet servir]
+username,password,firstname,lastname,email,course1,role1
+clara.soler,Smx@2024!,Clara,Soler Prat,clara.soler@fp-smx.local,MP08,student
+arnau.serra,Smx@2024!,Arnau,Serra Pons,arnau.serra@fp-smx.local,MP08,student
+nuria.marti,Smx@2024!,Nuria,Marti Bosch,nuria.marti@fp-smx.local,MP08,student
+pol.garcia,Smx@2024!,Pol,Garcia Rius,pol.garcia@fp-smx.local,MP08,student
+mireia.tomas,Smx@2024!,Mireia,Tomas Grau,mireia.tomas@fp-smx.local,MP08,student
 ```
 
 ![[usuaris-importats.png]]

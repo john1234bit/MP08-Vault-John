@@ -43,16 +43,18 @@ pol.garcia,Smx@2024!,Pol,Garcia Rius,pol.garcia@fp-smx.local,MP08,student
 mireia.tomas,Smx@2024!,Mireia,Tomas Grau,mireia.tomas@fp-smx.local,MP08,student
 ```
 
-![[usuaris-importats.png]]
-![[participants-i-grup.png]]
+![[Captura de pantalla 2026-12-09 123420.png]]
+
+![[Captura de pantalla 2026-12-09 125414.png]]
 
 ## Verificació de permisos (compte estudiant)
 
-| Rol / Usuari | Àmbit d'aplicació | Gestió d'usuaris i cursos | Edició de continguts (`MP08`) | Accés a `Site administration` |
-| :--- | :--- | :--- | :--- | :--- |
-| **System Manager** (`gestor-smx`) | Tot el sistema (Global) | Sí (crear, editar i matricular usuaris/cursos) | Sí | Sí (gestió de plataforma, sense configuració tècnica del servidor) |
-| **Teacher** (`professor`) | Curs `MP08` | Només gestionar participants/grups dins de `MP08` | Sí (`Edit mode` disponible) | No |
-| **Student** (`clara.soler`, etc.) | Curs `MP08` | No | No (només lectura i lliurament d'activitats) | No |
+| Rol / Usuari                      | Àmbit d'aplicació       | Gestió d'usuaris i cursos                         | Edició de continguts (`MP08`)                | Accés a `Site administration`                                      |
+| :-------------------------------- | :---------------------- | :------------------------------------------------ | :------------------------------------------- | :----------------------------------------------------------------- |
+| **System Manager** (`gestor-smx`) | Tot el sistema (Global) | Sí (crear, editar i matricular usuaris/cursos)    | Sí                                           | Sí (gestió de plataforma, sense configuració tècnica del servidor) |
+| **Teacher** (`professor`)         | Curs `MP08`             | Només gestionar participants/grups dins de `MP08` | Sí (`Edit mode` disponible)                  | No                                                                 |
+| **Student** (`clara.soler`, etc.) | Curs `MP08`             | No                                                | No (només lectura i lliurament d'activitats) | No                                                                 |
+|                                   |                         |                                                   |                                              |                                                                    |
 
 > [!TIP] Reflexió
 > [!tip] Reflexió
